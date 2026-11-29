@@ -1,5 +1,7 @@
 # Claude Code skill for Instagram Reels hooks, TikTok and YouTube Shorts scripts
 
+[![skills.sh](https://www.skills.sh/b/s77sh/viral-reel-playbook)](https://www.skills.sh/s77sh/viral-reel-playbook)
+
 I built **viral-reel-playbook** from the transcripts of six reels by six creators. It's a free [Claude Code](https://claude.com/claude-code) skill for Reels, TikTok and Shorts scripts.
 
 **The aim is videos people watch to the end** and that bring in clients. Each rule links back to the reel it came from:
